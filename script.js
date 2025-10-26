@@ -176,8 +176,8 @@ function unindent_clicked() {
     textOutput.innerHTML = text;
 }
 
-function about_clicked(){
-    clickLink("about.html");
+function about_clicked() {
+    clickLink("https://xavilab.com");
 }
 
 function clickLink(url){

@@ -18,77 +18,74 @@
 
         </td>
         <td class="content">
-            <h1>Tips for using this tool:</h1>
-            <button onclick="back_clicked()">Back</button>
-            <pre>
+            <div class="tips-container">
+                <h1>Tips for using this tool</h1>
+                <button onclick="back_clicked()">Back</button>
 
-1. Don't access nested elements directly. This because you can't do double subscripts in recipies.
-Example:
-    instead of:
-        grid[1][2] = 3
-    use:
-        grid[1] = row
-        row[2] = 3
+                <div class="tip-section">
+                    <h2>1. Don't access nested elements directly</h2>
+                    <p>You can't do double subscripts in recipes.</p>
+                    <div class="example-box">
+                        <p><strong>Instead of:</strong></p>
+                        <pre>grid[1][2] = 3</pre>
+                        <p><strong>Use:</strong></p>
+                        <pre>grid[1] = row
+row[2] = 3</pre>
+                    </div>
+                    <p>This also applies to nested dictionaries as well.</p>
+                </div>
 
-this also applies to nested dictionaries as well.
+                <div class="tip-section">
+                    <h2>2. Avoid nested parentheses</h2>
+                    <p>It breaks the regex parser, and makes your code more readable anyway.</p>
+                    <div class="example-box">
+                        <p><strong>Instead of:</strong></p>
+                        <pre>list.append((tempF-32)*5/9)</pre>
+                        <p><strong>Use:</strong></p>
+                        <pre>tempC = (tempF-32)*5/9
+list.append(tempC)</pre>
+                    </div>
+                </div>
 
+                <div class="tip-section">
+                    <h2>3. Please still check each line for mistakes</h2>
+                    <p>Some of the more exotic aspects of Python have not been implemented into the recipe formatter yet.</p>
 
+                    <div class="feature-lists">
+                        <div class="feature-column">
+                            <h3>✓ Recognized features:</h3>
+                            <ul>
+                                <li>Lists</li>
+                                <li>Dictionaries</li>
+                                <li>For and while loops</li>
+                                <li>Range</li>
+                                <li>Random</li>
+                            </ul>
+                        </div>
+                        <div class="feature-column">
+                            <h3>✗ Unrecognized features:</h3>
+                            <ul>
+                                <li>Sets</li>
+                                <li>Floor division</li>
+                                <li>Bitwise operators</li>
+                                <li>List comprehensions</li>
+                                <li>Default dictionaries</li>
+                                <li>Classes</li>
+                                <li>Type casting</li>
+                                <li>Many many more</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
 
-
-2. Avoid nested parentheses. It breaks my regex, and I'm not making a full blown
- interpreter for this. Also, it makes your code more readable anyways, which is
- good when you want to translate it into a recipe.
-Example:
-    instead of:
-        list.append((tempF-32)*5/9)
-    use:
-        tempC = (tempF-32)*5/9
-        list.append(tempC)
-
-
-
-
-3. Please still check each line for mistakes. If you put that much trust in a
- random person's code to do your assignment, I'm very flattered, thank you,
- but please don't. Some of the more exotic aspects of python I have not
- implemented into the recipe formatter yet.
-
- Examples of recognized python features:
-    - Lists
-    - Dictionaries
-    - For and while loops
-    - Range
-    - Random
- Examples of unrecognized python features:
-    - Sets
-    - Floor division
-    - Bitwise operators
-    - List comprehensions
-    - Default dictionaries
-    - Classes
-    - Type casting
-    - Many many more
-
-
-
-
-4. Why can't it write my inputs and outputs WAAAAAHH
-
-The point of this tool is to show how stupid certain aspects of recipes are.
-The fact a couple lines of replaceAll using regex can get you to 80% of a full
-recipe is proof that writing recipe steps is redundant work, and is basically
-porting your python program to another language. Inputs and outputs, however,
-actually require brainpower to write, and to automate that task would require
-something like ChatGPT. This aspect of recipies can at least be justified in
-the name of learning. This is not a tool for avoiding learning.
-Sorry you'll still have to write your inputs and outputs yourself :3
-
-
-
-
-
-
-                    </pre>
+                <div class="tip-section">
+                    <h2>4. Why can't it write my inputs and outputs?</h2>
+                    <p>The point of this tool is to show how certain aspects of recipes are redundant. The fact that a few lines of regex can get you to 80% of a full recipe proves that writing recipe steps is basically porting your Python program to another language.</p>
+                    <p>Inputs and outputs, however, actually require thought to write, and automating that would require something like ChatGPT. This aspect of recipes can at least be justified in the name of learning.</p>
+                    <p><strong>This is not a tool for avoiding learning.</strong></p>
+                    <p>Sorry, you'll still have to write your inputs and outputs yourself :3</p>
+                </div>
+            </div>
         </td>
         <td>
 
